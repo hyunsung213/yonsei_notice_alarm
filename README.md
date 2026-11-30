@@ -9,7 +9,6 @@
 
 - **기간:** 2026.02.18 – 2026.02.25
 - **형태:** 개인 프로젝트
-- **내 역할:** 단독 개발. 사람이 쓴 커밋 21/21(전체 216개 중 195개는 Actions 봇의 lastId.json 자동 갱신)
 - **진행 상태:** 완성
 - **저장소:** [yonsei_notice_alarm](https://github.com/hyunsung213/yonsei_notice_alarm) (크롤러)
 - **이 저장소:** 크롤러
